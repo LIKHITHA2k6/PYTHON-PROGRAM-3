@@ -1,0 +1,9 @@
+def fact(num):
+  if num==0:
+  return 1
+else:
+  return num*fact(num-1)
+n = int(input('enter the value of n :"))
+r = int(input('enter the value of r (r cannot be negative or greater than n'))
+ncr = fact(n)/fact(n-r))
+print(n,'c',r,"=",n(r))
